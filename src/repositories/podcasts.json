@@ -1,0 +1,14 @@
+[
+    {
+        "podcastName": "flow",
+        "episode": "CBUM - Flow #319",
+        "videoId": "pQSuQmUfS30",
+        "categories": ["saúde", "esporte", "bodybuilding"]
+    },
+    {
+        "podcastName": "venus",
+        "episode": "ESPECIAL DE NATAL - Venus #100",
+        "videoId": "abc12345",
+        "categories": ["entretenimento", "conversa"]
+    }
+]
